@@ -12,7 +12,7 @@ export const BUSINESS_INFO = {
 
 export const HERO_STATS = [
   { value: '18,500+', label: 'Professionals Trained' },
-  { value: '97.4%', label: 'First-Attempt Pass Rate' },
+  { value: '99%', label: 'First-Attempt Pass Rate' },
   { value: '45+', label: 'Countries Served' },
   { value: '1-on-1 & Batch', label: 'Flexible Live Delivery' },
 ];
